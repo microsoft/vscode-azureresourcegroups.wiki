@@ -1,3 +1,3 @@
-### Delete confirmation
-
-Change `azureResourceGroups.deleteConfirmation` to `ClickButton` if you want a delete confirmation dialog without having to enter the name of the resource group.
+- azureResourceGroups.deleteConfirmation
+  - **EnterName** (default): Prompts with an input box where you enter the resource group name to delete.
+  - **ClickButton**: Prompts with a warning dialog where you click a button to delete.
