@@ -1,4 +1,13 @@
-Guide for updating a client extension to be compatible with the Azure Resources API V2.
+## Context
+
+Client extensions will undergo two updates related to the V2 API.
+
+1. Updates needed to make client extension compatible with V2 API, without actually consuming the V2 API.
+2. Full upgrade and migration to the V2 API.
+
+This is a guide for part 1 of the upgrade.
+
+## Migrating
 
 Extension must be using the latest version of the utils package.
 
