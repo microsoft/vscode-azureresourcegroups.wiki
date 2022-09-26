@@ -11,8 +11,6 @@ This is a guide for part 1 of the upgrade.
 
 ## Migrating
 
-Extension must be using the latest version of the utils package.
-
 ### Prerequisites
 
 - [ ] Update utils package
