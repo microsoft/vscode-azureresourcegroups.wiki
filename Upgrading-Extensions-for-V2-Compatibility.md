@@ -12,7 +12,8 @@ This is a guide for part 1 of the upgrade.
 ### Prerequisites
 
 - [ ] Update utils package
-    Currently, the latest utils package is https://github.com/microsoft/vscode-azuretools/pull/1229.
+    
+Currently, the latest utils package is https://github.com/microsoft/vscode-azuretools/pull/1229
 
 ### Code changes
 
