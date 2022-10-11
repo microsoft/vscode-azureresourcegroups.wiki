@@ -19,7 +19,7 @@ This is a guide for part 1 of the upgrade.
 
 - [ ] Replace `registerCommand` uses with `registerCommandWithTreeNodeUnwrapping`
 - [ ] Resolvers must be registered with an `AzExtResourceType` ID
-      The `id` argument when calling `registerApplicationResourceResolver` must be an `AzExtResourceType`.
+    - [ ] The `id` argument when calling `registerApplicationResourceResolver` must be an `AzExtResourceType`.
 
 ### Extension manifest updates
 - [ ] Add V2 contributions to package.json
