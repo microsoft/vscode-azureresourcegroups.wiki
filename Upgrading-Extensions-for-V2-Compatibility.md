@@ -5,7 +5,7 @@
 Client extensions will undergo two updates related to the V2 API.
 
 1. Updates needed to make client extension compatible with V2 API, without actually consuming the V2 API.
-2. Full upgrade and migration to the V2 API.
+2. Full upgrade and migration to the V2 API. Lots of code changes will be required for this step.
 
 This is a guide for part 1 of the upgrade.
 
