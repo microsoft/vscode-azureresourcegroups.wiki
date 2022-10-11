@@ -24,7 +24,7 @@ This is a guide for part 1 of the upgrade.
 ### Extension manifest updates
 - [ ] Add V2 contributions to package.json
 
-```json
+```
     "contributes": {
         "x-azResourcesV2": {
             "application": {
