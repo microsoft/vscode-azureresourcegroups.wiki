@@ -23,6 +23,33 @@ This is a guide for part 1 of the upgrade.
 
 ### Extension manifest updates
 - [ ] Add V2 contributions to package.json
+
+```json
+    "contributes": {
+        "x-azResourcesV2": {
+            "application": {
+                "branches": [
+                    {
+                        "type": "FunctionApp" // must match ID used to register the resolver
+                    }
+                ]
+            },
+            // needed if extension contributes workspace views
+            "workspace": {
+                "branches": [
+                    {
+                        "type": "func" // must match ID used to register the workspace resource provider
+                    }
+                ],
+                "resources": [
+                    {
+                        "type": "func" // must match ID used to register the workspace resource provider
+                    }
+                ]
+            }
+        },
+```
+
 - [ ] Commands should show on `azureResourceGroupsV2` view instead of `azureResourceGroups` view
 - [ ] Change commands attached to `azureResourceTypeGroup` tree items to use `AzExtResourceType` contexts [Example](https://github.com/microsoft/vscode-azurefunctions/compare/main...alex/api-v2-compat#diff-7ae45ad102eab3b6d7e7896acd08c427a9b25b346470d7bc6507b6481575d519L383-R390)
 
