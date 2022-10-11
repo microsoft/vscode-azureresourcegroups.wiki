@@ -1,5 +1,3 @@
-🚧 WIP 🚧 
-
 ## Context
 
 Client extensions will undergo two updates related to the V2 API.
