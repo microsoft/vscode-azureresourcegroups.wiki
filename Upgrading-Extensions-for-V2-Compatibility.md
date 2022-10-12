@@ -9,6 +9,8 @@ This is a guide for part 1 of the upgrade.
 
 ## Migrating
 
+Make these changes and raise a PR against the api-v2 branch (create the api-v2 branch if it doesn't exist). 
+
 ### Prerequisites
 
 - [ ] Update utils package
