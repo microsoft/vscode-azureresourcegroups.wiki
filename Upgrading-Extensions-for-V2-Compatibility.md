@@ -58,3 +58,12 @@ Currently, the latest utils package is https://github.com/microsoft/vscode-azure
 [Use Azure Functions as an example](https://github.com/microsoft/vscode-azurefunctions/compare/main...alex/api-v2-compat)
 
 ## Testing
+
+Run the extension alongside Resource Groups, specifically the changes in this PR https://github.com/microsoft/vscode-azureresourcegroups/pull/358.
+
+In Resource Groups repo:
+1. Checkout the `bmw/philliphoff-resource-api-compatshim` branch.
+2. Run `npm run compile`
+
+In client extension:
+1. Run and Debug the "Launch Extension + Host" configuration. You can create it if it doesn't exist. [Example](https://github.com/microsoft/vscode-azurefunctions/blob/1d2514971b53806b9352844eadfc350cf31d4a56/.vscode/launch.json#L23)
