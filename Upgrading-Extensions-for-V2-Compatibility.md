@@ -68,3 +68,7 @@ In Resource Groups repo:
 
 In client extension:
 1. Run and Debug the "Launch Extension + Host" configuration. You can create it if it doesn't exist. [Example](https://github.com/microsoft/vscode-azurefunctions/blob/1d2514971b53806b9352844eadfc350cf31d4a56/.vscode/launch.json#L23)
+
+You should see the V2 views, use these for testing!
+
+<img width="163" alt="image" src="https://user-images.githubusercontent.com/12476526/195711896-05ea5e55-d7b5-44ba-8eb4-956e1947be44.png">
