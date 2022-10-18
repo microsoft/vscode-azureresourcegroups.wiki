@@ -19,7 +19,7 @@ Currently, the latest utils package is https://github.com/microsoft/vscode-azure
 
 ### Code changes
 
-- [ ] Replace `registerCommand` uses with `registerCommandWithTreeNodeUnwrapping`
+- [ ] Replace `registerCommand` uses with `registerCommandWithTreeNodeUnwrapping` for commands that can be invoked from the tree.
 - [ ] Resolvers must be registered with an `AzExtResourceType` ID
     - [ ] The `id` argument when calling `registerApplicationResourceResolver` must be an `AzExtResourceType`.
 
