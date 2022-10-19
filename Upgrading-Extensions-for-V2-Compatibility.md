@@ -52,7 +52,6 @@ Currently, the latest utils package is https://github.com/microsoft/vscode-azure
         },
 ```
 
-- [ ] Commands should be attached to the new views, `azureResourceGroupsV2` view instead of `azureResourceGroups` view and `azureWorkspaceV2` instead of `azureWorkspace`
 - [ ] Change commands attached to `azureResourceTypeGroup` tree items to use `AzExtResourceType` contexts [Example](https://github.com/microsoft/vscode-azurefunctions/compare/main...alex/api-v2-compat#diff-7ae45ad102eab3b6d7e7896acd08c427a9b25b346470d7bc6507b6481575d519L383-R390)
 
 [Use Azure Functions as an example](https://github.com/microsoft/vscode-azurefunctions/compare/main...alex/api-v2-compat)
